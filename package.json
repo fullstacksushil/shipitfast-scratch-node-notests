@@ -1,0 +1,12 @@
+{
+  "name": "shipitfast-scratch-node-notests",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node --check index.js"
+  },
+  "dependencies": {
+    "postgres": "3.4.7"
+  }
+}
